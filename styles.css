@@ -1,0 +1,36 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+header {
+    font-family: Arial, sans-serif;
+}
+
+/* color columna izquierda */
+
+.bg-primary {
+    background-color: #2c3e50 !important;
+}
+
+/* opacidad barra progreso */
+
+.progress {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* color texto derecha */
+
+.text-primary {
+    color: #3498db !important;
+}
+
+/* animación tarjetas */
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
